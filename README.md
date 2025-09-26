@@ -7,11 +7,11 @@
 ---
 
 ## 👥 Integrantes do Grupo
-- Nome 1 (RM xxxx)  
-- Nome 2 (RM xxxx)  
-- Nome 3 (RM xxxx)  
-- Nome 4 (RM xxxx)  
-- Nome 5 (RM xxxx)  
+- Paulo Cesar de Govea Junior - (RM:566034)
+- Guilherme Vilela Perez - (RM:564422)
+- Gustavo Panham Dourado - (RM:563904)
+- Christian Schunck de Almeida - (RM:563850)
+- Thomas Jeferson Santana Wang - (RM565104)
 
 ---
 
@@ -110,7 +110,7 @@ Exemplo de script em /iot-devices/sensor-publisher.sh:
 bash
 Copiar código
 #!/bin/bash
-# Grupo: Nome1, Nome2, Nome3, Nome4, Nome5
+# CODE-VERA
 mosquitto_pub -h localhost -t "vinheria/sensor1" -m '{"temperatura":22.5,"umidade":65,"luminosidade":120,"timestamp":"2025-09-25T15:00:00Z"}'
 Exemplo de script em /scripts/test-flow.sh:
 
